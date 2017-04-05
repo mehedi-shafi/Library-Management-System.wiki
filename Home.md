@@ -39,36 +39,45 @@ There are several (around 26) front end web pages which make up the interface of
 
 ## Pages with their works and description
 
-### Landing
+_Landing_
+
 	Landing page is the starting page of the system. Everyone who tries to enter the system will go through this page to navigate the location he desires. This page navigates to: - log in/ signup, project details. This page also let the no registered visitor to browse and look up books.  
 
 
-### Login/ signup
+_Login/ signup_
+
 	This page is a form page which let new users to register for the library or existing users to log in to their account. Logged in users will be navigated to their dashboard and registered user will be redirect to this page again to log in with their log in credentials as of given in the signup form. 
  
 
-### Dashboard 
+_Dashboard _
+
 	Dashboard is the main pages like control panel or system that will let user do use the resources of their accounts and library resources. The dashboard consists of various pages. The pages are categorized in 4 sections. They are 
+
 General
+
 Profile
+
 Admin
+
 Browse
 
 The admin panel can only be accessed with an authorization level admin or creator. Other than that General and profile section is visible to all registered users. And anyone can see the Browse section with or without logging in. 
 
-### General
+_General_
+
 	This section includes the summary of a user/ admin/ creator’s library status, bookshelf and his library statistics. Basically the summary is made up with his/her recent activities while the library statistics is build up with his/her latest payment information. And the bookshelf contains the information about the person’s reading. There he/she can find the books he/she has already read or is reading currently or the book(s) he/she has borrowed from the library.  [Fig 3.a]
 
-### Profile
+_Profile_
+
 	This section includes the personal information about the user. User can also modify his/her personal information that was given while registering except the fact that no one can change the gender once set. User can also change the password information to make his/her login more secured and being well aware of being the only one to use that account. [Fig 3.b]
 
-### Admin 
+_Admin _
 
 Only user with authentication level admin or higher can access this panel. This panel is for the library moderator to moderate the system content. 
 
 Admin can assign a book that a user wants to borrow for a specific period of time. The period of time is usually set by the admin while assigning. It will follow as the library standard protocol. 
 
-Admin can look up the information of any user. And remove him/her If wishes. 
+Admin can look up the information of any user. And remove him/her If wishes.
 
 An admin can also add another user as admin. But no user level account can be upgraded to an admin level account. 
 
@@ -80,7 +89,7 @@ Admins are also the ones to collect monthly fee of the library to keep the finan
 
 Admins can also generate report to evaluate the current processes that is going on with the library management and users.  
 
-### Browse
+_Browse_
 	This is the section which is also available for the non-registered users as well as the registered ones. This section let people browse through the collection of the library to get information about if he/she is willing to create account and enjoy the features that the system will allow or just read about the book summaries and later on buy or borrow from other source. 
 
 
@@ -115,16 +124,18 @@ Connection
 
 ## Reference
 
-### Templates
+## Templates
 
 Dashboard	: https://github.com/puikinsh/gentelella
+
 Login-signup	: https://colorlib.com/wp/html5-and-css3-login-forms/
+
 Landing page	: https://colorlib.com/wp/html5-landing-page-templates/
 
 ### Project Repository
 
 https://github.com/mehedi-shafi/Library-Management-System 
 
-### Demo Live Version
+## Demo Live Version
 
 https://libraryenf.000webhostapp.com 
