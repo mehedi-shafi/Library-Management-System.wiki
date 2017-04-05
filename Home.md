@@ -54,7 +54,7 @@ Profile
 Admin
 Browse
 
-> > > The admin panel can only be accessed with an authorization level admin or creator. Other than that General and profile section is visible to all registered users. And anyone can see the Browse section with or without logging in. 
+The admin panel can only be accessed with an authorization level admin or creator. Other than that General and profile section is visible to all registered users. And anyone can see the Browse section with or without logging in. 
 
 ### General
 	This section includes the summary of a user/ admin/ creator’s library status, bookshelf and his library statistics. Basically the summary is made up with his/her recent activities while the library statistics is build up with his/her latest payment information. And the bookshelf contains the information about the person’s reading. There he/she can find the books he/she has already read or is reading currently or the book(s) he/she has borrowed from the library.  [Fig 3.a]
@@ -99,17 +99,17 @@ Connection
 
 ## Installation
 
->> Install XAMPP / WAMPP or MYSQL and PHP individually working with any APCHE server. (local)
->> Start mysql, apache
->> Clone or download the project as zip
->> extract and copy the ___Library-Management-System___ folder to ___htdocs___ or whatever server folder you have for your application from step 01.
->> Download the ```library.sql```
->> Create a database in phpmyadmin named ___******library******___ 
->> Import the library.sql in the database
->> Change your mysql password to 'open' for the 'root' user.
-      >>> Or you can just move change the line ```$dbpass = "open";``` to ```$dbpass = "";``` in all the .php files. 
->> In your browser go to ___http://localhost/Library-Management-System/production/___
->> for log in use ******admin****** as both ID and password to get admin control in the dashboard.
+1. Install XAMPP / WAMPP or MYSQL and PHP individually working with any APCHE server. (local)
+2. Start mysql, apache
+3. Clone or download the project as zip
+4. extract and copy the ___Library-Management-System___ folder to ___htdocs___ or whatever server folder you have for your application from step 01.
+5. Download the ```library.sql```
+6. Create a database in phpmyadmin named ___******library******___ 
+7. Import the library.sql in the database
+8. Change your mysql password to 'open' for the 'root' user.
+      8.1. Or you can just move change the line ```$dbpass = "open";``` to ```$dbpass = "";``` in all the .php files. 
+9. In your browser go to ___http://localhost/Library-Management-System/production/___
+10. for log in use ******admin****** as both ID and password to get admin control in the dashboard.
 
 
 
